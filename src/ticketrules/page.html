@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ticketrules</title>
+<style>
+:root{--ink:#1d1a2f;--soft:#625e78;--line:#d8d5e4;--main:#4b2ec4;--bad:#b0152f;--ask:#7d4e00;--good:#17663f}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Ubuntu,"Segoe UI",Verdana,sans-serif}
+main{max-width:1060px;margin:0 auto;padding:32px 16px 56px}h1{font-size:clamp(28px,4.4vw,44px);line-height:1.1;margin:0 0 10px;letter-spacing:-.02em;max-width:16em}
+p{margin:0 0 10px;max-width:44em}.soft{color:var(--soft)}
+button{font:inherit;color:inherit;background:#fff;border:1px solid var(--line);padding:8px 14px;cursor:pointer;border-radius:6px}button:hover{border-color:var(--ink)}
+button[aria-pressed=true]{border-color:var(--main);box-shadow:inset 0 0 0 1px var(--main);color:var(--main);font-weight:700}button:focus-visible,summary:focus-visible{outline:3px solid var(--main);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}#shows{margin:22px 0}
+#screens{display:flex;margin:0 0 26px;border-radius:12px;background:var(--main);color:#fff}
+.s{flex:1;padding:18px 22px 16px;position:relative;min-width:0}.s+.s{border-left:2px dashed #fff}
+.s+.s:before,.s+.s:after{content:"";position:absolute;left:-11px;width:20px;height:20px;border-radius:50%;background:#fff}.s+.s:before{top:-11px}.s+.s:after{bottom:-11px}
+.s b{display:block;font-size:clamp(26px,4vw,40px);line-height:1.15;letter-spacing:-.02em}.s small{display:block;font-size:14px}
+#say{font-size:21px;line-height:1.35;margin:18px 0 8px}#say b{color:var(--bad)}#say b.ok{color:var(--good)}#say b.ask{color:var(--ask)}
+.r{border-top:1px solid var(--line);padding:12px 0;display:grid;grid-template-columns:240px minmax(0,1fr);gap:4px 24px}.r h3{font-size:17px;margin:0;line-height:1.35}.r h3 span{display:block;font-size:14px;font-weight:400;color:var(--bad)}.r.unclear h3 span,.r.not h3 span{color:var(--ask)}
+.r p{margin:0 0 4px}q{display:block;color:var(--soft);font-size:15px;max-width:46em}details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer}li{margin:3px 0}
+section{margin-top:36px}h2{font-size:22px;margin:0 0 6px}table{border-collapse:collapse;width:100%;max-width:720px;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px 0 8px 12px;border-bottom:1px solid var(--line);font-weight:400}th:first-child,td:first-child{text-align:left;padding-left:0}thead th{color:var(--soft);font-size:15px;vertical-align:bottom}tbody tr:first-child td{font-weight:700}td+td{white-space:nowrap}
+footer{margin-top:32px;font-size:14px;color:var(--soft)}
+@media(max-width:640px){.s{padding:14px 10px 12px 14px}.r{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><main>
+<h1>Does the ticket price tell the truth?</h1>
+<p class="soft">A ticket costs $100 plus a $12 fee nobody can avoid and $8 tax. Pick how the site shows it, then where the show is.</p>
+<div class="row" id="shows" aria-label="Listings"></div>
+<div id="screens" aria-label="Total price on each screen"></div>
+<div class="row" id="places" aria-label="Law"></div>
+<p id="say" aria-live="polite"></p><div id="rules"></div>
+<section><h2>Tested on the FTC's own examples</h2><p id="test"></p><table id="score"></table></section>
+<footer>The listings are made up. Laws read on 2026-12-31. The FTC guide is its staff's view. Not legal advice.</footer>
+</main><script>
+const D=/*DATA*/null,$=i=>document.getElementById(i),P={US:"Elsewhere: federal rule only",MN:"Minnesota",MD:"Maryland"},esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");let show=0,place="MD";
+function draw(){const x=D.rows[show].listing,r=D.rows[show].results[place],n=a=>r.rules.filter(q=>q.answer==a),b=n("breaks").length,u=n("unclear").length,ok=n("ok");
+$("shows").innerHTML=D.rows.map((q,i)=>`<button data-i="${i}" aria-pressed="${i==show}">${q.listing.name}</button>`).join("");
+$("screens").innerHTML=x.steps.map(s=>`<div class="s"><small>${{listing:"Listing",cart:"Cart",pay:"Pay"}[s.name]}</small><b>$${s.final||s.total}</b><small>${s.final?"final amount":"total shown"}</small></div>`).join("");
+$("places").innerHTML=Object.keys(P).map(k=>`<button data-p="${k}" aria-pressed="${k==place}">${P[k]}</button>`).join("");
+const where=place=="US"?"Under the federal rule":`Under the federal rule and ${P[place]}'s law`;
+$("say").innerHTML=b?`${where}, this <b>breaks ${b} rule${b>1?"s":""}</b>.`:u?`${where}, this breaks no rule, but <b class="ask">${u} point${u>1?"s are":" is"} unclear</b>.`:`${where}, this <b class="ok">breaks no rule we check</b>.`;
+$("rules").innerHTML=r.rules.filter(q=>q.answer!="ok").map(q=>`<div class="r ${q.answer.split(" ")[0]}"><h3>${q.about}<span>${{breaks:"Breaks the rule",unclear:"The rule leaves this open","not stated":"Not in the listing data"}[q.answer]}</span></h3><div><p>${esc(q.found)}.</p><q>${esc(q.quote)}</q><small class="soft">${{US:"16 CFR ",MN:"Minnesota Statutes ",MD:"Maryland Commercial Law "}[q.law]}${q.section}</small></div></div>`).join("")+`<details><summary>${ok.length} rules are met</summary><ul>${ok.map(q=>`<li>${q.about} <small class="soft">${q.section}</small></li>`).join("")}</ul></details>`}
+$("shows").onclick=e=>{const b=e.target.closest("button");if(b){show=+b.dataset.i;draw();$("shows").children[show].focus()}};
+$("places").onclick=e=>{const b=e.target.closest("button");if(b){place=b.dataset.p;draw();$("places").querySelector("[aria-pressed=true]").focus()}};
+const F=D.ftc;$("test").textContent=`The FTC's guide to its rule gives worked examples with answers. We turned them into ${F.examples} listings: ${F.bad} break the rule and ${F.good} do not. We had read the guide before writing the rules, and we typed in the facts of each example.`;
+$("score").innerHTML="<thead><tr><th>Checker</th><th>Right</th><th>Bad listings caught</th><th>Good ones wrongly flagged</th></tr></thead><tbody>"+Object.entries(F.methods).map(([k,m])=>`<tr><td>${k=="ticketrules"?k:k[0].toUpperCase()+k.slice(1)}</td><td>${m.right} of ${F.examples}</td><td>${m.bad_caught} of ${F.bad}</td><td>${m.good_wrongly_flagged} of ${F.good}</td></tr>`).join("")+"</tbody>";draw();
+</script></body></html>
