@@ -1,0 +1,312 @@
+{
+ "ftc": {
+  "examples": 28,
+  "bad": 16,
+  "good": 12,
+  "rows": [
+   {
+    "listing_shows": "online fee left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "$199 shown as the total",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "$238 shown as the total",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "cleaning fee left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "towel fee left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "automatic fee left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "card surcharge left out, no other way to pay",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "resort fee left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "card surcharge left out, other ways to pay",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "package left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "binoculars left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "trip plan left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "sales tax left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "shipping left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "handling left out",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "damage charge left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "members' price shown as the total",
+    "breaks": true,
+    "found": [
+     "464.2(a)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "total shown, but smaller than the promotion",
+    "breaks": true,
+    "found": [
+     "464.2(b)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "no price shown",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "fee in the total, wrong purpose",
+    "breaks": true,
+    "found": [
+     "464.3"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "fee in the total, called a government charge",
+    "breaks": true,
+    "found": [
+     "464.3"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "total is right, no ticket behind it",
+    "breaks": true,
+    "found": [
+     "464.3"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": false,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "$5 of the tax line goes to the seller",
+    "breaks": true,
+    "found": [
+     "464.3"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "final amount smaller than the total",
+    "breaks": true,
+    "found": [
+     "464.2(b)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "final amount the same size as the total",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "tax and shipping never explained",
+    "breaks": true,
+    "found": [
+     "464.2(c)(1)"
+    ],
+    "ticketrules": true,
+    "every charge must be in the total": true,
+    "go by the charge's name": false
+   },
+   {
+    "listing_shows": "film ticket, fee left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   },
+   {
+    "listing_shows": "flat, fee left out",
+    "breaks": false,
+    "found": [],
+    "ticketrules": false,
+    "every charge must be in the total": true,
+    "go by the charge's name": true
+   }
+  ],
+  "methods": {
+   "ticketrules": {
+    "right": 28,
+    "bad_caught": 16,
+    "good_wrongly_flagged": 0
+   },
+   "every charge must be in the total": {
+    "right": 14,
+    "bad_caught": 12,
+    "good_wrongly_flagged": 10
+   },
+   "go by the charge's name": {
+    "right": 17,
+    "bad_caught": 8,
+    "good_wrongly_flagged": 3
+   }
+  }
+ },
+ "hand_written": {
+  "cases": 34,
+  "same_sections": 34,
+  "misses": []
+ },
+ "federal_listing_elsewhere": {
+  "US": [],
+  "MN": [
+   {
+    "section": "325F.676, subd. 2(a)(1)",
+    "about": "Total cost at all times",
+    "answer": "unclear",
+    "found": "On the listing screen, the total of $112.00 leaves out Sales tax. The law speaks of fees and surcharges and does not mention taxes"
+   },
+   {
+    "section": "325F.676, subd. 2(b)",
+    "about": "Price does not go up",
+    "answer": "unclear",
+    "found": "Tax adds $8.00 after the first price. The law does not say whether tax counts"
+   }
+  ],
+  "MD": [
+   {
+    "section": "13-310.1(b)(2)(i)",
+    "about": "Total with fees and taxes",
+    "answer": "breaks",
+    "found": "On the listing screen, the total is $112.00, and with Service fee for the ticket site and Sales tax it is $120.00"
+   }
+  ]
+ }
+}

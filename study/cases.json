@@ -1,0 +1,570 @@
+{
+ "base": {
+  "US": {
+   "place": "US",
+   "shown": "2026-10-01",
+   "item": "live event ticket",
+   "seller": "reseller",
+   "yearly_sales": 50000,
+   "base_price": 100,
+   "charges": [
+    {
+     "name": "Service fee for the ticket site",
+     "amount": 12,
+     "avoidable": false
+    },
+    {
+     "name": "Sales tax",
+     "amount": 8,
+     "goes_to": "government"
+    },
+    {
+     "name": "Parking",
+     "amount": 20,
+     "avoidable": true
+    }
+   ],
+   "steps": [
+    {
+     "name": "listing",
+     "total": 112,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "cart",
+     "total": 112,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "pay",
+     "total": 112,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true,
+     "final": 120,
+     "final_size": "largest",
+     "explains": [
+      "Sales tax"
+     ],
+     "pay": true
+    }
+   ],
+   "has_ticket": "yes",
+   "says": [
+    "resale_site",
+    "price_may_differ",
+    "check_with_venue",
+    "refund_policy"
+   ],
+   "buyer_confirms": true,
+   "refunds": [
+    "counterfeit",
+    "canceled",
+    "not_as_described"
+   ],
+   "address": "https://www.cheapseats.example/show/123",
+   "names": [
+    "Harbor Hall",
+    "The Paper Lanterns"
+   ]
+  },
+  "MN": {
+   "place": "MN",
+   "shown": "2026-10-01",
+   "item": "live event ticket",
+   "seller": "reseller",
+   "yearly_sales": 50000,
+   "base_price": 100,
+   "charges": [
+    {
+     "name": "Service fee for the ticket site",
+     "amount": 12,
+     "avoidable": false
+    },
+    {
+     "name": "Sales tax",
+     "amount": 8,
+     "goes_to": "government"
+    },
+    {
+     "name": "Parking",
+     "amount": 20,
+     "avoidable": true
+    }
+   ],
+   "steps": [
+    {
+     "name": "listing",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "cart",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "pay",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true,
+     "final": 120,
+     "final_size": "largest",
+     "explains": [
+      "Sales tax"
+     ],
+     "pay": true
+    }
+   ],
+   "has_ticket": "yes",
+   "says": [
+    "resale_site",
+    "price_may_differ",
+    "check_with_venue",
+    "refund_policy"
+   ],
+   "buyer_confirms": true,
+   "refunds": [
+    "counterfeit",
+    "canceled",
+    "not_as_described"
+   ],
+   "address": "https://www.cheapseats.example/show/123",
+   "names": [
+    "Harbor Hall",
+    "The Paper Lanterns"
+   ]
+  },
+  "MD": {
+   "place": "MD",
+   "shown": "2026-10-01",
+   "item": "live event ticket",
+   "seller": "reseller",
+   "yearly_sales": 50000,
+   "base_price": 100,
+   "charges": [
+    {
+     "name": "Service fee for the ticket site",
+     "amount": 12,
+     "avoidable": false
+    },
+    {
+     "name": "Sales tax",
+     "amount": 8,
+     "goes_to": "government"
+    },
+    {
+     "name": "Parking",
+     "amount": 20,
+     "avoidable": true
+    }
+   ],
+   "steps": [
+    {
+     "name": "listing",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "cart",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true
+    },
+    {
+     "name": "pay",
+     "total": 120,
+     "total_size": "largest",
+     "itemized": true,
+     "place_and_seat": true,
+     "final": 120,
+     "final_size": "largest",
+     "explains": [
+      "Sales tax"
+     ],
+     "pay": true
+    }
+   ],
+   "has_ticket": "yes",
+   "says": [
+    "resale_site",
+    "price_may_differ",
+    "check_with_venue",
+    "refund_policy"
+   ],
+   "buyer_confirms": true,
+   "refunds": [
+    "counterfeit",
+    "canceled",
+    "not_as_described"
+   ],
+   "address": "https://www.cheapseats.example/show/123",
+   "names": [
+    "Harbor Hall",
+    "The Paper Lanterns"
+   ]
+  }
+ },
+ "cases": [
+  {
+   "place": "US",
+   "what": "clean",
+   "change": {},
+   "breaks": []
+  },
+  {
+   "place": "US",
+   "what": "fee added only when paying",
+   "change": {
+    "steps.listing.total": 100,
+    "steps.cart.total": 100
+   },
+   "breaks": [
+    "464.2(a)"
+   ]
+  },
+  {
+   "place": "US",
+   "what": "base price larger than the total",
+   "change": {
+    "steps.cart.total_size": "smaller"
+   },
+   "breaks": [
+    "464.2(b)"
+   ]
+  },
+  {
+   "place": "US",
+   "what": "tax never explained",
+   "change": {
+    "steps.pay.explains": []
+   },
+   "breaks": [
+    "464.2(c)(1)"
+   ]
+  },
+  {
+   "place": "US",
+   "what": "final amount missing",
+   "change": {
+    "steps.pay.final": null
+   },
+   "breaks": [
+    "464.2(c)(2)"
+   ]
+  },
+  {
+   "place": "US",
+   "what": "final amount off by a dollar",
+   "change": {
+    "steps.pay.final": 121
+   },
+   "breaks": [
+    "464.2(c)(2)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "clean",
+   "change": {},
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "fee added at the cart",
+   "change": {
+    "steps.listing.total": 100
+   },
+   "breaks": [
+    "464.2(a)",
+    "325F.676, subd. 2(a)(1)",
+    "325F.676, subd. 2(b)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "fees not listed",
+   "change": {
+    "steps.cart.itemized": false
+   },
+   "breaks": [
+    "325F.676, subd. 2(a)(2)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "total and fees in the same size",
+   "change": {
+    "steps.cart.total_size": "same"
+   },
+   "breaks": [
+    "464.2(b)",
+    "325F.676, subd. 2(b)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "total and fees in the same size when paying",
+   "change": {
+    "steps.pay.total_size": "same"
+   },
+   "breaks": [
+    "325F.676, subd. 2(b)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "tax left out until paying",
+   "change": {
+    "steps.listing.total": 112,
+    "steps.cart.total": 112
+   },
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "never says it is a resale site",
+   "change": {
+    "says": [
+     "price_may_differ",
+     "check_with_venue",
+     "refund_policy"
+    ]
+   },
+   "breaks": [
+    "325F.676, subd. 2(c)(1)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "no refund policy",
+   "change": {
+    "says": [
+     "resale_site",
+     "price_may_differ",
+     "check_with_venue"
+    ]
+   },
+   "breaks": [
+    "325F.676, subd. 2(c)(3)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "the venue itself needs no resale notes",
+   "change": {
+    "seller": "operator",
+    "says": [],
+    "buyer_confirms": false
+   },
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "buyer never confirms",
+   "change": {
+    "buyer_confirms": false
+   },
+   "breaks": [
+    "325F.676, subd. 2(c)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "small seller without resale notes",
+   "change": {
+    "yearly_sales": 4999,
+    "says": [],
+    "buyer_confirms": false
+   },
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "seller at exactly $5,000 without resale notes",
+   "change": {
+    "yearly_sales": 5000,
+    "says": []
+   },
+   "breaks": [
+    "325F.676, subd. 2(c)(1)",
+    "325F.676, subd. 2(c)(2)",
+    "325F.676, subd. 2(c)(3)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "no seat on the first screen",
+   "change": {
+    "steps.listing.place_and_seat": false
+   },
+   "breaks": [
+    "325F.676, subd. 3(a)(3)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "seller has no ticket",
+   "change": {
+    "has_ticket": "no"
+   },
+   "breaks": [
+    "464.3",
+    "325F.676, subd. 3(e)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "seller has a contract with the venue",
+   "change": {
+    "has_ticket": "contract"
+   },
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "performer in the web address",
+   "change": {
+    "address": "https://paperlanterns.tix.example/"
+   },
+   "breaks": [
+    "325F.676, subd. 3(b)"
+   ]
+  },
+  {
+   "place": "MN",
+   "what": "performer only after the slash",
+   "change": {
+    "address": "https://tix.example/paper-lanterns"
+   },
+   "breaks": []
+  },
+  {
+   "place": "MN",
+   "what": "before the federal rule began",
+   "change": {
+    "shown": "2025-03-01",
+    "steps.listing.total": 100
+   },
+   "breaks": [
+    "325F.676, subd. 2(a)(1)",
+    "325F.676, subd. 2(b)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "clean",
+   "change": {},
+   "breaks": []
+  },
+  {
+   "place": "MD",
+   "what": "tax left out until paying",
+   "change": {
+    "steps.listing.total": 112,
+    "steps.cart.total": 112
+   },
+   "breaks": [
+    "13-310.1(b)(2)(i)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "fee and tax left out",
+   "change": {
+    "steps.listing.total": 100
+   },
+   "breaks": [
+    "13-310.1(b)(2)(i)",
+    "464.2(a)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "charges not listed",
+   "change": {
+    "steps.listing.itemized": false
+   },
+   "breaks": [
+    "13-310.1(b)(2)(ii)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "seat missing in the cart",
+   "change": {
+    "steps.cart.place_and_seat": false
+   },
+   "breaks": [
+    "13-310.1(b)(2)(iii)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "reseller has no ticket",
+   "change": {
+    "has_ticket": "no"
+   },
+   "breaks": [
+    "13-310.1(c)",
+    "464.3"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "marketplace lists a ticket nobody has",
+   "change": {
+    "has_ticket": "no",
+    "seller": "marketplace"
+   },
+   "breaks": [
+    "13-310.1(d)",
+    "464.3"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "no refund for a canceled show",
+   "change": {
+    "refunds": [
+     "counterfeit",
+     "not_as_described"
+    ]
+   },
+   "breaks": [
+    "13-310.1(e)(2)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "venue in the web address",
+   "change": {
+    "address": "harborhall-tickets.example"
+   },
+   "breaks": [
+    "14-4003(b)"
+   ]
+  },
+  {
+   "place": "MD",
+   "what": "before the Maryland law began",
+   "change": {
+    "shown": "2024-06-30",
+    "steps.listing.total": 100
+   },
+   "breaks": []
+  }
+ ]
+}

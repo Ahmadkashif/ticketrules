@@ -1,0 +1,763 @@
+{
+ "source": "https://www.ftc.gov/business-guidance/resources/rule-unfair-or-deceptive-fees-frequently-asked-questions",
+ "read": "2026-12-31",
+ "examples": [
+  {
+   "quote": "An online ticket retailer requires people to pay a fee to purchase live-event tickets online. The fee cannot be avoided and must be included in the total price",
+   "listing_shows": "online fee left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Online fee",
+      "amount": 8,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A resort charges a nightly rate of $199, plus a mandatory resort fee of $39 per day. The required resort fee must be included in the total price",
+   "listing_shows": "$199 shown as the total",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 199,
+    "charges": [
+     {
+      "name": "Resort fee",
+      "amount": 39,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 199,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A resort charges a nightly rate of $199, plus a mandatory resort fee of $39 per day. The required resort fee must be included in the total price",
+   "listing_shows": "$238 shown as the total",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 199,
+    "charges": [
+     {
+      "name": "Resort fee",
+      "amount": 39,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 238,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A vacation rental adds a cleaning fee that consumers must pay in addition to the nightly rate. The cleaning fee must be included in the total price.",
+   "listing_shows": "cleaning fee left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 150,
+    "charges": [
+     {
+      "name": "Cleaning fee",
+      "amount": 60,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 150,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "if a hotel requires guests to pay for towels, the hotel must include the towel fee in the total price",
+   "listing_shows": "towel fee left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 120,
+    "charges": [
+     {
+      "name": "Towels",
+      "amount": 5,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 120,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "a business cannot treat as optional an automatic fee that it removes only if a person notices and challenges it",
+   "listing_shows": "automatic fee left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 80,
+    "charges": [
+     {
+      "name": "Venue support",
+      "amount": 4,
+      "avoidable": true,
+      "preselected": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 80,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "An online ticket seller automatically charges a 3% credit card surcharge on top of the advertised price and the seller does not offer another viable online payment method without a fee.",
+   "listing_shows": "card surcharge left out, no other way to pay",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Card surcharge",
+      "amount": 3,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "At check-in, a hotel automatically charges a resort fee for the use of its facilities, although it waives the fee if a guest notices and challenges it.",
+   "listing_shows": "resort fee left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 180,
+    "charges": [
+     {
+      "name": "Resort fee",
+      "amount": 30,
+      "avoidable": true,
+      "preselected": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 180,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "charges a 3% surcharge when people buy tickets with a credit card but not when people pay with a payment app, debit card, or cash",
+   "listing_shows": "card surcharge left out, other ways to pay",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 20,
+    "charges": [
+     {
+      "name": "Card surcharge",
+      "amount": 0.6,
+      "avoidable": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 20,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A live music venue offers event tickets for $150 and a VIP package for $200 that includes the event ticket, drinks, and an appetizer. The VIP package is an optional ancillary good or service",
+   "listing_shows": "package left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 150,
+    "charges": [
+     {
+      "name": "VIP package",
+      "amount": 50,
+      "avoidable": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 150,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "Binocular rental is an optional ancillary good or service",
+   "listing_shows": "binoculars left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 60,
+    "charges": [
+     {
+      "name": "Binoculars",
+      "amount": 10,
+      "avoidable": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 60,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "The guest affirmatively must check a box to add the plan (the plan is not pre-selected). In this case, the plan is an optional ancillary good or service.",
+   "listing_shows": "trip plan left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 140,
+    "charges": [
+     {
+      "name": "Trip protection",
+      "amount": 15,
+      "avoidable": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 140,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "taxes or other government charges;",
+   "listing_shows": "sales tax left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Sales tax",
+      "amount": 8,
+      "goes_to": "government"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A business can – but is not required to – exclude shipping charges from the total price.",
+   "listing_shows": "shipping left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Shipping",
+      "amount": 6,
+      "goes_to": "shipping"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "Handling charges are not shipping charges. A business must include handling charges in the total price.",
+   "listing_shows": "handling left out",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Shipping and handling",
+      "amount": 6,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "fees for late payment or charges for damage to a hotel room",
+   "listing_shows": "damage charge left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 140,
+    "charges": [
+     {
+      "name": "Damage charge",
+      "amount": 200,
+      "avoidable": true,
+      "after_purchase": true
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 140,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "If a promotion is available only to some people, such as people who enroll in a rewards program, the total price is the price offered to everyone.",
+   "listing_shows": "members' price shown as the total",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 85,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "it must display the total price without the promotion most prominently",
+   "listing_shows": "total shown, but smaller than the promotion",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "smaller"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "If a business advertises a general discount such as “50% off,” without displaying the price of any particular good or service, the display would not require disclosure of the total price.",
+   "listing_shows": "no price shown",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Online fee",
+      "amount": 8,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "ad",
+      "shows_price": false
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A hotel charges an “environmental fee” but doesn’t actually use the fee to promote environmental sustainability or conservation.",
+   "listing_shows": "fee in the total, wrong purpose",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "short stay",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Environmental fee",
+      "amount": 5,
+      "avoidable": false,
+      "true_purpose": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 105,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A ticket seller says a “usage fee” is required by the government when it is not.",
+   "listing_shows": "fee in the total, called a government charge",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Usage fee",
+      "amount": 5,
+      "avoidable": false,
+      "said_to_be": "government"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 105,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "A speculative ticket seller advertises it has tickets available for a sold-out concert at a certain price but doesn’t actually have those tickets.",
+   "listing_shows": "total is right, no ticket behind it",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "no",
+    "seller": "reseller"
+   }
+  },
+  {
+   "quote": "includes a “taxes and fees” charge at checkout that inflates the actual government taxes and fees because it includes an amount that the ticket seller keeps as profit",
+   "listing_shows": "$5 of the tax line goes to the seller",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Sales tax",
+      "amount": 8,
+      "goes_to": "government"
+     },
+     {
+      "name": "Rest of the taxes and fees line",
+      "amount": 5,
+      "avoidable": false,
+      "said_to_be": "government"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 105,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "The final amount of payment must be displayed as prominently as, or more prominently than, the total price.",
+   "listing_shows": "final amount smaller than the total",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Sales tax",
+      "amount": 8,
+      "goes_to": "government"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     },
+     {
+      "name": "pay",
+      "total": 100,
+      "total_size": "same",
+      "final": 108,
+      "final_size": "smaller",
+      "explains": [
+       "Sales tax"
+      ],
+      "pay": true
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "The final amount of payment must be displayed as prominently as, or more prominently than, the total price.",
+   "listing_shows": "final amount the same size as the total",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Sales tax",
+      "amount": 8,
+      "goes_to": "government"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     },
+     {
+      "name": "pay",
+      "total": 100,
+      "total_size": "same",
+      "final": 108,
+      "final_size": "same",
+      "explains": [
+       "Sales tax"
+      ],
+      "pay": true
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "the business must clearly and conspicuously disclose the amount and purpose of those charges",
+   "listing_shows": "tax and shipping never explained",
+   "breaks": true,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "live event ticket",
+    "base_price": 100,
+    "charges": [
+     {
+      "name": "Sales tax",
+      "amount": 8,
+      "goes_to": "government"
+     },
+     {
+      "name": "Shipping",
+      "amount": 6,
+      "goes_to": "shipping"
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 100,
+      "total_size": "largest"
+     },
+     {
+      "name": "pay",
+      "total": 100,
+      "total_size": "same",
+      "final": 114,
+      "final_size": "largest",
+      "explains": [],
+      "pay": true
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "In general, pre-recorded audio and visual performances and film screenings are not live events covered by the Rule.",
+   "listing_shows": "film ticket, fee left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "film ticket",
+    "base_price": 12,
+    "charges": [
+     {
+      "name": "Online fee",
+      "amount": 2,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 12,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  },
+  {
+   "quote": "Long-term or other rental housing that involves an ongoing landlord-tenant relationship;",
+   "listing_shows": "flat, fee left out",
+   "breaks": false,
+   "listing": {
+    "place": "US",
+    "shown": "2026-10-01",
+    "item": "long rental",
+    "base_price": 900,
+    "charges": [
+     {
+      "name": "Move-in fee",
+      "amount": 200,
+      "avoidable": false
+     }
+    ],
+    "steps": [
+     {
+      "name": "listing",
+      "total": 900,
+      "total_size": "largest"
+     }
+    ],
+    "has_ticket": "yes"
+   }
+  }
+ ]
+}

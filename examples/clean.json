@@ -1,0 +1,73 @@
+{
+ "place": "MN",
+ "shown": "2026-10-01",
+ "item": "live event ticket",
+ "seller": "reseller",
+ "yearly_sales": 50000,
+ "base_price": 100,
+ "charges": [
+  {
+   "name": "Service fee for the ticket site",
+   "amount": 12,
+   "avoidable": false
+  },
+  {
+   "name": "Sales tax",
+   "amount": 8,
+   "goes_to": "government"
+  },
+  {
+   "name": "Parking",
+   "amount": 20,
+   "avoidable": true
+  }
+ ],
+ "steps": [
+  {
+   "name": "listing",
+   "total": 120,
+   "total_size": "largest",
+   "itemized": true,
+   "place_and_seat": true
+  },
+  {
+   "name": "cart",
+   "total": 120,
+   "total_size": "largest",
+   "itemized": true,
+   "place_and_seat": true
+  },
+  {
+   "name": "pay",
+   "total": 120,
+   "total_size": "largest",
+   "itemized": true,
+   "place_and_seat": true,
+   "final": 120,
+   "final_size": "largest",
+   "explains": [
+    "Sales tax"
+   ],
+   "pay": true
+  }
+ ],
+ "has_ticket": "yes",
+ "says": [
+  "resale_site",
+  "price_may_differ",
+  "check_with_venue",
+  "refund_policy"
+ ],
+ "buyer_confirms": true,
+ "refunds": [
+  "counterfeit",
+  "canceled",
+  "not_as_described"
+ ],
+ "address": "https://www.cheapseats.example/show/123",
+ "names": [
+  "Harbor Hall",
+  "The Paper Lanterns"
+ ],
+ "name": "Balcony seat, Minnesota"
+}

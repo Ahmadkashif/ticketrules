@@ -1,0 +1,47 @@
+{
+ "US 2025-05-12": {
+  "quotes": 6,
+  "found": 6,
+  "missing": []
+ },
+ "US 2026-12-28": {
+  "quotes": 6,
+  "found": 6,
+  "missing": []
+ },
+ "MN 2024": {
+  "quotes": 12,
+  "found": 12,
+  "missing": []
+ },
+ "MN 2025": {
+  "quotes": 12,
+  "found": 12,
+  "missing": []
+ },
+ "MN 2026": {
+  "quotes": 12,
+  "found": 12,
+  "missing": []
+ },
+ "MD 2024 act": {
+  "quotes": 9,
+  "found": 9,
+  "missing": []
+ },
+ "MD now": {
+  "quotes": 9,
+  "found": 9,
+  "missing": []
+ },
+ "MD now, addresses": {
+  "quotes": 1,
+  "found": 1,
+  "missing": []
+ },
+ "FTC guide": {
+  "quotes": 28,
+  "found": 28,
+  "missing": []
+ }
+}
